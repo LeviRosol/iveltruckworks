@@ -1,0 +1,24 @@
+# Ivel Truckworks
+
+> Ivel Truckworks is a custom truck project in Dexter, Iowa. Project LOWMOWR documents the Green Bean pickup build.
+
+Base URL: https://iveltruckworks.com/
+
+## Main site
+
+- [Home](https://iveltruckworks.com/pages/home/): Shop homepage and current site status.
+- [Socials](https://iveltruckworks.com/pages/socials/): Official Instagram and TikTok links.
+
+## Style Guide
+
+- [Brand standards](https://iveltruckworks.com/pages/style-guide/): Online guide overview and the first PDF edition.
+- [Standard logos](https://iveltruckworks.com/pages/style-guide/logos.html): Approved shields and downloads.
+- [Wordmarks](https://iveltruckworks.com/pages/style-guide/wordmarks.html): Three wordmark layouts in four colors.
+- [Logo usage](https://iveltruckworks.com/pages/style-guide/logo-usage.html): Clear space, minimum sizes, and placement examples.
+- [Palette](https://iveltruckworks.com/pages/style-guide/palette.html): Digital and physical color guidance.
+- [Fonts](https://iveltruckworks.com/pages/style-guide/fonts.html): Type hierarchy, sizing, tracking, and kerning.
+- [Production](https://iveltruckworks.com/pages/style-guide/production.html): Artwork handoff and proofing.
+- [Photography and voice](https://iveltruckworks.com/pages/style-guide/photography-voice.html): Build documentation and writing examples.
+- [Social branding](https://iveltruckworks.com/pages/style-guide/socials.html): Profile crops, page headers, and bios.
+- [Mockups](https://iveltruckworks.com/pages/style-guide/mockups.html): Apparel, vehicle, and merchandise examples.
+- [Style Guide PDF, Edition 01](https://iveltruckworks.com/assets/downloads/Ivel-Truckworks-Style-Guide-Edition-01.pdf): Dated downloadable edition.

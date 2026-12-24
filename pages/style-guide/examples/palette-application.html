@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ivel Truckworks | Palette in Use</title>
+<style>
+:root {
+  --navy: #061727;
+  --cream: #f9e9c6;
+  --paper: #fbf7ee;
+  --warm-gray: #ded5c3;
+  --steel: #465965;
+  --oxide: #9c432c;
+  --light-oxide: #d27a56;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--navy); font: 16px/1.55 Arial, sans-serif; }
+.wrap { width: min(100% - 40px, 1120px); margin-inline: auto; }
+header { background: var(--navy); color: var(--cream); }
+header .wrap, footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 16px; }
+header img { display: block; width: clamp(104px, 16vw, 172px); }
+nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: .87rem; }
+nav a { color: inherit; text-underline-offset: .3em; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+h1, h2, h3, p, figure { margin: 0; }
+.intro { padding-block: clamp(35px, 8vw, 86px) 26px; border-bottom: 3px solid var(--warm-gray); }
+h1, h2 { font-family: "Arial Black", Arial, sans-serif; font-weight: 900; line-height: 1; }
+h1 { font-size: clamp(46px, 8vw, 100px); letter-spacing: max(1px, .0125em); text-transform: uppercase; }
+h2 { font-size: clamp(30px, 5vw, 55px); letter-spacing: max(1px, .0125em); }
+.meta, .support, figcaption { color: var(--steel); }
+.meta { font-size: .82rem; font-weight: 750; letter-spacing: .09em; text-transform: uppercase; }
+.intro p:last-child { margin-top: 13px; max-width: 47ch; }
+.feature { display: grid; grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr); gap: clamp(20px, 4vw, 46px); padding-block: 30px 52px; align-items: start; }
+.photo { width: 100%; aspect-ratio: 4/3; object-fit: cover; object-position: center 68%; display: block; }
+figcaption { padding-top: 8px; font-size: .88rem; }
+.panel { background: var(--warm-gray); padding: clamp(20px, 4vw, 37px); }
+.panel h2 { margin-block: 8px 12px; }
+.cta { display: inline-block; padding: .65rem 1.1rem; margin-top: 18px; background: var(--oxide); color: var(--paper); font-weight: 750; text-decoration: none; }
+.cta:hover { text-decoration: underline; }
+.detail { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; border-block: 3px solid var(--warm-gray); padding-block: 25px; }
+.detail img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.detail h2 { margin-block: 8px 13px; }
+.notes { padding-block: 44px; }
+.notes h2 { font-size: clamp(26px, 4vw, 39px); margin-bottom: 17px; }
+.notes dl { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.notes dl > div { border: 2px solid var(--warm-gray); padding: 15px; }
+dt { font-weight: 750; }
+dd { margin: 5px 0 0; color: var(--steel); }
+.dot { display: inline-block; width: .8em; height: .8em; margin-right: .4em; background: var(--swatch); border: 1px solid var(--steel); }
+@media (max-width: 690px) {
+  .feature, .detail, .notes dl { grid-template-columns: 1fr; }
+}
+</style>
+<link rel="stylesheet" href="../../../assets/css/footer.css">
+<link rel="canonical" href="https://iveltruckworks.com/pages/style-guide/examples/palette-application.html">
+<link rel="icon" href="../../../assets/images/icons/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../../assets/images/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/images/icons/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="../../../site.webmanifest">
+<link rel="describedby" href="../../../llms.txt">
+<meta name="theme-color" content="#061727">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="index.html" aria-label="Ivel Truckworks homepage"><img src="../../../assets/images/brand/logos/001-primary.svg" alt="Ivel Truckworks"></a>
+    <nav aria-label="Page navigation">
+      <a href="index.html">Homepage mockup</a>
+      <a href="#color-notes">Color notes</a>
+    <a href="../index.html">Style Guide</a>
+  </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro" aria-labelledby="journal">
+    <p class="meta">Ivel Truckworks · Dexter, Iowa</p>
+    <h1 id="journal">Shop journal</h1>
+    <p class="support">Photos and notes from the Project LOWMOWR build.</p>
+  </section>
+  <section class="feature" aria-labelledby="project">
+    <figure>
+      <img class="photo" src="../../../assets/images/photography/001-lowmowr-drive-home.jpg" alt="Green Bean, a green and yellow vintage pickup, during the drive home">
+      <figcaption>Green Bean at a stop on the drive home.</figcaption>
+    </figure>
+    <div class="panel">
+      <p class="meta">Project LOWMOWR</p>
+      <h2 id="project">Green Bean</h2>
+      <p class="support">The build starts with the photos from the trip home.</p>
+      <a class="cta" href="#entry">Read the first entry</a>
+    </div>
+  </section>
+  <article class="detail" id="entry">
+    <img src="../../../assets/images/photography/002-lowmowr-roadside.jpg" alt="Green Bean in profile beside a wooded road">
+    <div>
+      <p class="meta">Build journal · Drive home</p>
+      <h2>The truck that came home</h2>
+      <p class="support">An early look at Green Bean’s stance and weathered paint, before the build work began.</p>
+    </div>
+  </article>
+  <section class="notes" id="color-notes" aria-labelledby="notes-heading">
+    <h2 id="notes-heading">Color notes</h2>
+    <dl>
+      <div><dt><span class="dot" style="--swatch:var(--steel)"></span>Steel · #465965</dt><dd>Captions, section labels, and supporting text. It gives the navy headings more emphasis and reads at 6.83:1 on paper and 5.01:1 on warm gray.</dd></div>
+      <div><dt><span class="dot" style="--swatch:var(--warm-gray)"></span>Warm Gray · #DED5C3</dt><dd>The project panel and section dividers. A larger block of warm gray gives supporting information its own space without adding another strong color.</dd></div>
+      <div><dt><span class="dot" style="--swatch:var(--navy)"></span>Navy and Cream</dt><dd>The logo, dark header and footer, and primary headings establish the identity. Shop Paper gives the journal a light reading surface.</dd></div>
+      <div><dt><span class="dot" style="--swatch:var(--oxide)"></span>Oxide and Light Oxide</dt><dd>Secondary brand accents for actions. Use Oxide on light surfaces and Light Oxide on navy, as shown in the footer.</dd></div>
+    </dl>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div class="site-footer__columns">
+      <div class="site-footer__brand">
+        <a href="../../home/index.html" aria-label="Ivel Truckworks home"><img src="../../../assets/images/brand/logos/001-primary.svg" alt="Ivel Truckworks" width="142" height="58"></a>
+        <p>Dexter, Iowa</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <p class="site-footer__label">Explore</p>
+        <ul>
+          <li><a href="../../home/index.html">Home</a></li>
+          <li><a href="../../socials/index.html">Socials</a></li>
+          <li><a href="../index.html">Style Guide</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Social media">
+        <p class="site-footer__label">Follow</p>
+        <ul>
+          <li><a href="https://www.instagram.com/iveltruckworks/">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@ivel.truckworks">TikTok</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="site-footer__copyright">© 2026 Ivel Truckworks</p>
+  </div>
+</footer>
+</body>
+</html>
