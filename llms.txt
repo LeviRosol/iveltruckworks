@@ -6,7 +6,8 @@ Base URL: https://iveltruckworks.com/
 
 ## Main site
 
-- [Home](https://iveltruckworks.com/): Shop homepage and current site status.
+- [Home](https://iveltruckworks.com/): Classic truck builds, Project LOWMOWR, and build scope.
+- [Contact](https://iveltruckworks.com/contact/): Classic truck build inquiries and the paid planning process.
 - [Socials](https://iveltruckworks.com/socials/): Official Instagram and TikTok links.
 
 ## Style Guide

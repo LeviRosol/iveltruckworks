@@ -1,0 +1,149 @@
+.build-page {
+  width: min(100% - 48px, 1112px);
+  max-width: none;
+  padding: 0 0 56px;
+}
+
+.build-hero,
+.build-feature,
+.build-scope,
+.intake-layout {
+  display: grid;
+  gap: clamp(24px, 5vw, 64px);
+}
+
+.build-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: center;
+  padding-block: clamp(38px, 6vw, 84px);
+}
+
+.build-hero h1,
+.intake-intro h1 {
+  margin: 0 0 18px;
+  font-size: clamp(2.5rem, 5.25vw, 4.85rem);
+}
+
+.build-hero__copy p:not(.guide-label),
+.build-feature p:not(.guide-label),
+.build-scope p:not(.guide-label),
+.intake-intro p:not(.guide-label),
+.intake-steps li {
+  color: var(--warm-gray);
+}
+
+.build-photo {
+  border-color: var(--steel);
+}
+
+.build-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.build-photo--hero img { object-position: center 88%; }
+.build-photo--side img { object-position: center 47%; }
+.build-photo figcaption { color: var(--warm-gray); font-size: .875rem; }
+
+.build-feature,
+.build-scope {
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: center;
+  padding-block: clamp(30px, 5vw, 56px);
+  border-top: 1px solid var(--steel);
+}
+
+.build-scope { align-items: start; }
+.build-text-link { color: var(--light-oxide); font-weight: 700; }
+
+.intake-layout {
+  grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr);
+  align-items: start;
+  padding-block: clamp(28px, 5vw, 58px) 0;
+}
+
+.intake-intro h1 { font-size: clamp(2.5rem, 4.5vw, 4.2rem); }
+.intake-intro h2 { font-size: 1.14rem; margin-top: 26px; }
+.intake-steps { padding-left: 1.1rem; }
+.intake-steps li { margin-bottom: 10px; }
+.intake-steps strong { color: var(--cream); }
+
+.intake-panel {
+  padding: clamp(16px, 4vw, 32px);
+  border: 1px solid var(--steel);
+}
+
+.intake-panel h2 { font-size: clamp(1.35rem, 2.5vw, 2rem); }
+
+.intake-form fieldset {
+  min-width: 0;
+  margin: 0 0 22px;
+  padding: 12px 0 0;
+  border: 0;
+  border-top: 1px solid var(--steel);
+}
+
+.intake-form legend {
+  padding: 0 12px 0 0;
+  color: var(--light-oxide);
+  font: 700 .875rem/1.25 Arial, sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.intake-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.intake-field-wide { grid-column: 1 / -1; }
+.intake-form label { display: block; margin-bottom: 5px; font-weight: 700; }
+.intake-form label span { color: var(--warm-gray); font-weight: 400; }
+
+.intake-form :is(input, select, textarea) {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid var(--steel);
+  border-radius: 2px;
+  padding: 9px 10px;
+  background: var(--paper);
+  color: var(--navy);
+  color-scheme: light;
+  font: inherit;
+}
+
+.intake-form textarea { resize: vertical; }
+.intake-form :is(input, select, textarea, button):focus-visible { outline: 2px solid var(--light-oxide); outline-offset: 3px; }
+.intake-form .guide-download { border: 0; cursor: pointer; }
+.intake-form .guide-download:disabled { opacity: .65; cursor: not-allowed; }
+.intake-note, .intake-status { color: var(--warm-gray); font-size: .875rem; }
+.intake-fields .intake-note { margin: 5px 0 0; }
+.intake-fields .intake-note--before { margin: 0 0 8px; }
+.intake-status { min-height: 1.5em; margin: 10px 0 0; }
+.intake-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+@media (max-width: 760px) {
+  .build-hero, .build-feature, .build-scope, .intake-layout { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 450px) {
+  .build-page { width: calc(100% - 32px); }
+  .intake-fields { grid-template-columns: 1fr; }
+}
+
+.intake-confirmation {
+  width: min(460px, calc(100% - 32px));
+  padding: clamp(18px, 5vw, 32px);
+  border: 1px solid var(--steel);
+  background: var(--navy);
+  color: var(--cream);
+}
+
+.intake-confirmation::backdrop { background: rgb(6 23 39 / 76%); }
+.intake-confirmation h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
+.intake-confirmation p { color: var(--warm-gray); }
+.intake-confirmation button { border: 0; cursor: pointer; }
+.intake-confirmation button:focus-visible { outline: 2px solid var(--cream); outline-offset: 3px; }

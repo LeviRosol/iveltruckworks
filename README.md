@@ -8,7 +8,8 @@ This repository contains the public website, the online Style Guide, and the dow
 
 | Public page | Contents |
 | --- | --- |
-| [Home](https://iveltruckworks.com/) | The shop website’s coming-soon page. |
+| [Home](https://iveltruckworks.com/) | Project LOWMOWR, classic truck work, and build inquiries. |
+| [Contact](https://iveltruckworks.com/contact/) | Classic truck build inquiries and the planning process. |
 | [Socials](https://iveltruckworks.com/socials/) | [Instagram @iveltruckworks](https://www.instagram.com/iveltruckworks/) and [TikTok @ivel.truckworks](https://www.tiktok.com/@ivel.truckworks). |
 | [Style Guide](https://iveltruckworks.com/style-guide/) | Logos, wordmarks, usage, typography, palette, production, photography and voice, social branding, and mockups. |
 | [Style Guide PDF](assets/downloads/Ivel-Truckworks-Style-Guide-Edition-01.pdf) | Edition 01, dated December 24, 2026. |
@@ -38,6 +39,16 @@ The repository’s Pages source is **GitHub Actions**, with **iveltruckworks.com
 2. Commit the intended changes and push them to `main`.
 3. In **Actions**, check that **Deploy static site to GitHub Pages** succeeded. To redeploy the existing commit without a push, select that workflow, click **Run workflow**, and choose `main`.
 4. Verify the live homepage, Socials, and Style Guide. Use a logo or wordmark download and the PDF download to check that they save the selected files.
+
+## Build inquiry delivery
+
+The static Contact page posts inquiries to Formspree using the public endpoint in the Contact source. Visitors submit from the page and see confirmation when Formspree accepts the request.
+
+1. In Formspree, manage the inbox and notification address for the build inquiry form. Keep account credentials and the notification email there.
+2. If the form changes, update `data-endpoint` in [the Contact source](pages/contact/index.html) with the new public endpoint. Submission is disabled while that setting is empty.
+3. Send a test inquiry after publishing. Check that the confirmation appears and that the email reaches your inbox.
+
+[Formspree HTML form setup](https://help.formspree.io/articles/building-your-form/building-an-html-form/)
 
 ## Updating the guide
 

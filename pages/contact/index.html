@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Get in touch with Ivel Truckworks about classic truck builds, air ride, or fabrication in Dexter, Iowa.">
+<title>Ivel Truckworks | Build Inquiries</title>
+<link rel="stylesheet" href="../../assets/css/site.css">
+<link rel="stylesheet" href="../../assets/css/footer.css">
+<link rel="canonical" href="https://iveltruckworks.com/contact/">
+<link rel="icon" href="../../assets/images/icons/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/images/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/images/icons/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="../../site.webmanifest">
+<link rel="describedby" href="../../llms.txt">
+<meta name="theme-color" content="#061727">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ivel Truckworks">
+<meta property="og:title" content="Ivel Truckworks | Build Inquiries">
+<meta property="og:description" content="Get in touch with Ivel Truckworks about classic truck builds, air ride, or fabrication in Dexter, Iowa.">
+<meta property="og:url" content="https://iveltruckworks.com/contact/">
+<meta property="og:image" content="https://iveltruckworks.com/assets/images/sharing/social-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ivel Truckworks shield beside Green Bean, the Project LOWMOWR pickup">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/css/intake.css">
+</head>
+<body>
+<header class="guide-header landing-header">
+  <a href="../../index.html" aria-label="Ivel Truckworks home"><img src="../../assets/images/brand/logos/001-primary.svg" alt="Ivel Truckworks"></a>
+  <nav class="site-menu" aria-label="Main navigation"><a href="../home/index.html">Home</a><a href="../socials/index.html">Socials</a><a href="../style-guide/index.html">Style Guide</a><a href="../contact/index.html" aria-current="page">Contact</a></nav>
+</header>
+<main class="build-page">
+  <div class="intake-layout">
+    <section class="intake-intro" aria-labelledby="intake-title">
+      <p class="guide-label">Ivel Truckworks · Dexter, Iowa</p>
+      <h1 id="intake-title">Build inquiries</h1>
+      <p>Tell me what you’re starting with, what you want to change, and what you want to keep about the truck.</p>
+      <h2>What I take on</h2>
+      <p>Classic trucks are my lane. I’m interested in air ride, suspension, chassis and drivetrain work, and rust repair. If the project needs dent repair or paint, we can talk about coordinating that with a body shop.</p>
+      <h2>How it starts</h2>
+      <ol class="intake-steps">
+        <li><strong>Talk through the project.</strong> I’ll review what you send and reach out if it looks like a build we’d both want to take on.</li>
+        <li><strong>Build Planning.</strong> If there’s a fit, we can move into a paid planning phase to review the truck, agree on priorities, and put together a scope and budget.</li>
+        <li><strong>Schedule the work.</strong> Once we agree on the plan, we can talk timing, transport to and from Dexter, and build updates along the way.</li>
+      </ol>
+    </section>
+
+    <section class="intake-panel" aria-labelledby="form-title">
+      <h2 id="form-title">Tell me about your truck</h2>
+      <p class="intake-note">All fields are required unless marked optional.</p>
+
+      <form class="intake-form" id="build-inquiry" method="post" data-endpoint="https://formspree.io/f/mgayreln" aria-describedby="intake-status">
+        <fieldset>
+          <legend>About you</legend>
+          <div class="intake-fields">
+            <div class="intake-field-wide"><label for="full-name">Name</label><input id="full-name" name="name" autocomplete="name" maxlength="100" required></div>
+            <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+            <div><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" required></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>The truck</legend>
+          <div class="intake-fields">
+            <div><label for="truck">Year, make, and model</label><input id="truck" name="truck" maxlength="120" placeholder="1973 Chevrolet C10" required></div>
+            <div><label for="truck-location">Truck location</label><input id="truck-location" name="truck_location" maxlength="120" placeholder="City, state" required></div>
+            <div><label for="ownership">Do you own the truck?</label><select id="ownership" name="ownership" required>
+              <option value="">Select one</option>
+              <option>Yes</option>
+              <option>I have one in mind</option>
+              <option>I’m still looking</option>
+            </select></div>
+            <div class="intake-field-wide">
+              <label for="vehicle-state">What’s the current state of your vehicle?</label>
+              <textarea id="vehicle-state" name="vehicle_state" rows="3" maxlength="1500" required aria-describedby="state-hint"></textarea>
+              <p class="intake-note" id="state-hint">Is it running, apart, or partly built? Mention any known rust or mechanical issues. If you’re still looking, describe the truck you have in mind.</p>
+            </div>
+            <div class="intake-field-wide">
+              <label for="photos">Link to photos <span>(optional)</span></label>
+              <input id="photos" name="photo_url" type="url" maxlength="700" placeholder="https://" aria-describedby="photo-hint">
+              <p class="intake-note" id="photo-hint">If you have a shared album or folder, include a link I can open.</p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>The build</legend>
+          <div class="intake-fields">
+            <div class="intake-field-wide">
+              <label for="caliber">What kind of build are you aiming for?</label>
+              <select id="caliber" name="project_caliber" required>
+                <option value="">Select the closest fit</option>
+                <option>Mechanical Build</option>
+                <option>Clean Patina Build</option>
+                <option>30 Foot'er Build</option>
+                <option>Frame Off Build</option>
+                <option>SEMA Build</option>
+              </select>
+            </div>
+            <div class="intake-field-wide">
+              <label for="daily-driver">Do you plan to daily-drive the truck?</label>
+              <select id="daily-driver" name="daily_driver" required>
+                <option value="">Select one</option>
+                <option>Yes, literally daily</option>
+                <option>Yes, in good weather</option>
+                <option>Yes, including road trips</option>
+                <option>No, it’ll get trailered to shows.</option>
+              </select>
+            </div>
+            <div class="intake-field-wide">
+              <label for="acquired-parts">What parts have you already acquired? <span>(optional)</span></label>
+              <textarea id="acquired-parts" name="acquired_parts" rows="3" maxlength="1500"></textarea>
+            </div>
+            <div class="intake-field-wide">
+              <label for="fabricators">Are there any parts fabricators you want to work with? <span>(optional)</span></label>
+              <input id="fabricators" name="preferred_fabricators" maxlength="500" placeholder="For example, PorterBuilt or AlexVMetalworks">
+            </div>
+            <div class="intake-field-wide">
+              <label for="unique-build">What makes this build unique in your mind?</label>
+              <textarea id="unique-build" name="what_makes_it_unique" rows="3" maxlength="1500" required></textarea>
+            </div>
+            <div class="intake-field-wide">
+              <label for="project">What’s your overall vision for the truck?</label>
+              <p class="intake-note intake-note--before" id="vision-hint">Tell me what you want to change, what you want to preserve, and how you want the truck to look and drive.</p>
+              <textarea id="project" name="project" rows="5" maxlength="3000" required aria-describedby="vision-hint"></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Budget and timing</legend>
+          <div class="intake-fields">
+            <div class="intake-field-wide">
+              <label for="budget">What’s your anticipated build spend?</label>
+              <p class="intake-note intake-note--before" id="budget-hint">Parts and labor, excluding the purchase price of the truck.</p>
+              <select id="budget" name="anticipated_build_spend" required aria-describedby="budget-hint">
+                <option value="">Select a range</option>
+                <option>$10,000–$20,000</option>
+                <option>$20,000–$30,000</option>
+                <option>$30,000–$50,000</option>
+                <option>$50,000–$100,000</option>
+                <option>$100,000+</option>
+              </select>
+            </div>
+            <div class="intake-field-wide">
+              <label for="ideal-start">Ideal start</label>
+              <select id="ideal-start" name="ideal_start" required>
+                <option value="">Select a timeframe</option>
+                <option>3–6 months</option>
+                <option>6–9 months</option>
+                <option>This year</option>
+                <option>Next year</option>
+              </select>
+            </div>
+            <div class="intake-field-wide">
+              <label for="target-completion">Target completion</label>
+              <select id="target-completion" name="target_completion" required>
+                <option value="">Select a timeframe</option>
+                <option>3–6 months</option>
+                <option>6–9 months</option>
+                <option>This year</option>
+                <option>Next year</option>
+              </select>
+            </div>
+            <div class="intake-field-wide">
+              <label for="previous-build">Have you ever had a vehicle built for you?</label>
+              <select id="previous-build" name="previous_vehicle_build" required>
+                <option value="">Select one</option>
+                <option>Yes</option>
+                <option>No</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="intake-trap" aria-hidden="true"><label for="inquiry-website">Leave this field blank</label><input id="inquiry-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+        <p class="intake-note">Thanks for taking the time to fill this out. I’m looking forward to seeing what you have in mind, and I’ll use the contact info you shared to follow up soon.</p>
+        <button class="guide-download" type="submit" disabled>Send build inquiry</button>
+        <p class="intake-status" id="intake-status" role="status"></p>
+        <noscript><p class="intake-note">Enable JavaScript to send a build inquiry.</p></noscript>
+      </form>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div class="site-footer__columns">
+      <div class="site-footer__brand">
+        <a href="../home/index.html" aria-label="Ivel Truckworks home"><img src="../../assets/images/brand/logos/001-primary.svg" alt="Ivel Truckworks" width="142" height="58"></a>
+        <p>Dexter, Iowa</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <p class="site-footer__label">Explore</p>
+        <ul>
+          <li><a href="../home/index.html">Home</a></li>
+          <li><a href="../socials/index.html">Socials</a></li>
+          <li><a href="../style-guide/index.html">Style Guide</a></li>
+          <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Social media">
+        <p class="site-footer__label">Follow</p>
+        <ul>
+          <li><a href="https://www.instagram.com/iveltruckworks/">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@ivel.truckworks">TikTok</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="site-footer__copyright">© 2026 Ivel Truckworks</p>
+  </div>
+</footer>
+<dialog class="intake-confirmation" id="intake-confirmation" aria-labelledby="intake-confirmation-title" aria-describedby="intake-confirmation-message">
+  <h2 id="intake-confirmation-title">Inquiry sent</h2>
+  <p id="intake-confirmation-message">Thanks for taking the time to tell me about your truck. I’m excited to read through your ideas, and I’ll get back to you soon.</p>
+  <form method="dialog">
+    <button class="guide-download" autofocus>Got it</button>
+  </form>
+</dialog>
+<script src="../../assets/js/contact.js"></script>
+</body>
+</html>
