@@ -61,3 +61,44 @@ document.querySelectorAll("[data-logo]").forEach((card) => {
     });
   });
 });
+
+const downloadLinks = document.querySelectorAll("a[download]");
+if (downloadLinks.length) {
+  const status = document.createElement("p");
+  status.className = "download-status";
+  status.setAttribute("role", "status");
+  document.body.append(status);
+
+  downloadLinks.forEach((link) => {
+    link.addEventListener("click", async (event) => {
+      event.preventDefault();
+      if (link.getAttribute("aria-busy") === "true") return;
+      if (location.protocol === "file:") {
+        status.textContent = "Open the local preview through a web server to download files.";
+        return;
+      }
+
+      link.setAttribute("aria-busy", "true");
+      status.textContent = "";
+      try {
+        const file = new URL(link.href);
+        const response = await fetch(file, { mode: "same-origin" });
+        if (!response.ok) throw new Error("Download request failed.");
+
+        const contents = await response.blob();
+        const objectUrl = URL.createObjectURL(contents.slice(0, contents.size, "application/octet-stream"));
+        const save = document.createElement("a");
+        save.href = objectUrl;
+        save.download = decodeURIComponent(file.pathname.split("/").pop());
+        document.body.append(save);
+        save.click();
+        save.remove();
+        setTimeout(() => URL.revokeObjectURL(objectUrl), 30_000);
+      } catch {
+        status.textContent = "The file could not be downloaded. Please try again.";
+      } finally {
+        link.removeAttribute("aria-busy");
+      }
+    });
+  });
+}

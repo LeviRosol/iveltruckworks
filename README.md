@@ -19,13 +19,14 @@ This repository contains the static site for [iveltruckworks.com](https://iveltr
 Run this from the repository root and open <http://localhost:8000/>:
 
 ```sh
-python3 -m http.server 8000
+python3 scripts/build_site.py _site
+python3 -m http.server 8000 --directory _site
 ```
 
-The site is plain HTML, CSS, and JavaScript with no build step. The root `index.html` takes visitors to `pages/home/`. Site sections live under `pages/`, and shared styles, images, and downloads live under `assets/`.
+The site uses plain HTML, CSS, and JavaScript. Edit source pages under `pages/` and shared files under `assets/`. The Python staging step generates the production routes in a new output directory. Use an unused directory name when rebuilding to avoid overwriting an existing preview.
 
 ## Publishing and maintenance
 
-Publish the repository root with GitHub Pages. The `CNAME` file specifies `iveltruckworks.com`, and `.nojekyll` keeps the site static. Site navigation and asset paths are relative, so local and repository-subpath previews work.
+Set **Settings → Pages → Source** to **GitHub Actions**. The [Pages workflow](.github/workflows/static.yml) builds and publishes only the generated site on pushes to `main`. It serves Home at `/`, Socials at `/socials/`, and guide chapters at URLs such as `/style-guide/logos/`. Previous `/pages/…` URLs redirect to their replacements. Keep `iveltruckworks.com` set as the custom domain in the Pages settings.
 
 Update the files under `assets/` when brand artwork changes. The guide previews and downloads those same files. When a new PDF edition is ready, update the download link at the end of the [online guide](pages/style-guide/index.html#style-guide). Add new public pages to [sitemap.xml](sitemap.xml) and update the relevant links in [llms.txt](llms.txt).

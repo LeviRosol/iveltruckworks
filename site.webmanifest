@@ -3,7 +3,7 @@
   "short_name": "Ivel Truckworks",
   "description": "Custom trucks and Project LOWMOWR from Dexter, Iowa.",
   "id": "./",
-  "start_url": "./pages/home/",
+  "start_url": "./",
   "scope": "./",
   "display": "browser",
   "background_color": "#061727",
